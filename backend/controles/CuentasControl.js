@@ -1,6 +1,6 @@
 const cuentas = require('../Cuentas');
 
-
+//hoolaaa
 const getAllCuentas = (req, res) => {
   try {
     const response = {
